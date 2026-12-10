@@ -4,6 +4,10 @@ Data analyst who turns raw data into decisions with **SQL and Power BI**, backed
 
 📍 Based in Melbourne · 🎓 Postgraduate student at RMIT University · 💼 Open to Data Analyst roles
 
+🔬 **Data Analyst Intern & Research Assistant, CSIRO Data61** (Feb to Jun 2026)
+
+🌐 **Portfolio website:** [minhphucle.vercel.app](https://minhphucle.vercel.app)
+
 ---
 
 ## Featured projects
@@ -34,7 +38,7 @@ Data analyst who turns raw data into decisions with **SQL and Power BI**, backed
 | [MedConnect AI: Healthcare Referral Prototype](https://github.com/MINHPHUCLELUKE/Analytics-Portfolio/tree/main/medconnect-ai-referral-prototype)<br>[▶ View live](https://minhphucleluke.github.io/Analytics-Portfolio/medconnect-ai-referral-prototype/medconnectai.html) | Clickable GP portal prototype (illustrative mock data) covering the full referral lifecycle | HTML/JS |
 | [Software & System Deconstruction using UML](https://github.com/MINHPHUCLELUKE/Analytics-Portfolio/tree/main/uml-booking-system-analysis) | Activity, use case, class and state machine diagrams; gap analysis and business case for payment authorisation | UML |
 
-All coursework projects are indexed in [Analytics-Portfolio](https://github.com/MINHPHUCLELUKE/Analytics-Portfolio).
+Every project, with its business question and results, is on [minhphucle.vercel.app](https://minhphucle.vercel.app). The smaller projects' code and reports are in [Analytics-Portfolio](https://github.com/MINHPHUCLELUKE/Analytics-Portfolio).
 
 ---
 
@@ -51,5 +55,6 @@ All coursework projects are indexed in [Analytics-Portfolio](https://github.com/
 
 ## Contact
 
+- Website: [minhphucle.vercel.app](https://minhphucle.vercel.app)
 - Email: minhphucle.luke@gmail.com
 - LinkedIn: [minh-phuc-le-luke](https://www.linkedin.com/in/minh-phuc-le-luke/)
