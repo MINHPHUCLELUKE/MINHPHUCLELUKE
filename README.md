@@ -2,7 +2,7 @@
 
 Data analyst who turns raw data into decisions with **SQL and Power BI**, backed by a strong statistics base in **R and Python**. I build clean data models, write reconciled DAX and T-SQL, and explain what the numbers can and cannot support.
 
-📍 Based in Melbourne · 🎓 Postgraduate student at RMIT University · 💼 Open to Data Analyst roles
+📍 Based in Melbourne · 🎓 Master of Analytics graduate, RMIT University · 💼 Open to Data Analyst roles
 
 🔬 **Data Analyst Intern & Research Assistant, CSIRO Data61** (Feb to Jun 2026)
 
